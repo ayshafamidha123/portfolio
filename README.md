@@ -3,4 +3,4 @@
 
 Connect Me - [LinkedIn](https://www.linkedin.com/in/ayshafamidha)
 
-![image](sales (2).png)
+![image](sales.png)
